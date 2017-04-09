@@ -17,6 +17,16 @@ install postgresql and create a database sag with sag password (you can change i
 `sudo apt-get install postgresql postgresql-contrib libpq-dev python-dev`
 
 
+`su postgres`
+
+`createdb sag`
+
+`psql`
+
+`create user sag with encrypted password 'sag'; `
+
+
+
 make migrations
 
 `./manage.py makemigrations`
